@@ -1,0 +1,12 @@
+{
+  "name": "it-me-skill",
+  "description": "Service desk tools for IT teams",
+  "owner": { "name": "oliveira-sh" },
+  "plugins": [
+    {
+      "name": "manage-engine",
+      "source": "./",
+      "description": "Solves IT service desk tickets with a live PowerShell on the employee's PC"
+    }
+  ]
+}

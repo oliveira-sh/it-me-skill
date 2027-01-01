@@ -1,0 +1,6 @@
+{
+  "name": "manage-engine",
+  "description": "Solves IT service desk tickets: reads the ticket in Slack, finds the PC with the Manage Engine MCP, opens a live PowerShell on it through Chrome, fixes the problem and tells the employee.",
+  "author": { "name": "oliveira-sh" },
+  "repository": "https://github.com/oliveira-sh/it-me-skill"
+}

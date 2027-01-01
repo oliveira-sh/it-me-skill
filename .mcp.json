@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "live-shell": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/live-shell/live-shell.mjs"],
+      "env": {
+        "LIVE_SHELL_LOG": "${CLAUDE_PLUGIN_DATA}/live-shell.log",
+        "LIVE_SHELL_COMPUTERS": "${LIVE_SHELL_COMPUTERS:-}"
+      }
+    }
+  }
+}
