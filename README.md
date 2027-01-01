@@ -146,3 +146,7 @@ node live-shell/test/connect.test.mjs   # connection to Chrome
 ```
 
 An earlier version was tested on a real PC from WSL (Windows 11, Chrome 159): commands as SYSTEM and as the employee, install, uninstall and the window for the employee. The changes after it only ran against the simulated Chrome.
+
+## License
+
+[GNU General Public License v3.0](LICENSE)
